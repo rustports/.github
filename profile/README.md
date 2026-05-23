@@ -16,11 +16,9 @@ A *faithful port* mirrors the upstream's structure — same function names, bran
 
 End-user tools, each available as both a CLI binary and a library crate:
 
-- **biber** — biblatex bibliography processor (port of Perl `biber`)
-- **quickjs** — small JavaScript engine (port of QuickJS, C)
-- **pandoc** — universal document converter (port of `pandoc`, Haskell)
-- **ecj** — Eclipse JDT Java compiler frontend (port of `ecj`, Java)
-- **llvm** — Clang frontend from the LLVM monorepo (port of `clang`, C++)
+- [**biber**](https://github.com/rustports/biber) — biblatex bibliography processor (port of Perl `biber`)
+- [**quickjs**](https://github.com/rustports/quickjs) — small JavaScript engine (port of QuickJS, C)
+- [**pandoc**](https://github.com/rustports/pandoc) — universal document converter (port of `pandoc`, Haskell)
 
 Plus the supporting Haskell library chain pandoc depends on (`hs-*`).
 
